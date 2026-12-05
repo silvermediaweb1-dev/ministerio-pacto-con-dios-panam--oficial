@@ -1,0 +1,28 @@
+MINISTERIO EVANGELÍSTICO PACTO CON DIOS PANAMÁ
+Sitio web actualizado
+
+CONTENIDO
+- index.html: página principal.
+- styles.css: diseño adaptable a celular, tableta y computadora.
+- script.js: menú móvil accesible y año automático.
+- assets/: logotipo, 10 fotografías y video originales del ministerio.
+
+PARA PROBAR EN TU COMPUTADORA
+1. Descomprime esta carpeta completa.
+2. Abre index.html con Chrome, Edge o Firefox.
+3. Mantén la carpeta assets junto a index.html y no cambies sus nombres.
+
+PARA PUBLICAR
+Sube TODO el contenido de esta carpeta a la carpeta pública de tu servicio de alojamiento (por ejemplo, public_html). El archivo principal debe quedar como index.html. No subas solamente el HTML: también se necesitan styles.css, script.js y la carpeta assets.
+
+CONTACTO INCLUIDO
+WhatsApp: +507 6577-8436
+Consigna: Restaurando vidas para Cristo
+
+PENDIENTE DE INFORMACIÓN DEL MINISTERIO
+- Enlaces oficiales de Facebook e Instagram (no venían en los archivos).
+- Confirmar que el número de WhatsApp publicado sigue siendo el correcto.
+- Si desean agregar dirección, horarios, nombres de pastores o calendario de actividades, enviar los datos confirmados.
+
+NOTA
+La web usa Google Fonts si hay conexión a internet; si no, utiliza fuentes alternativas del dispositivo. El video de portada puede tardar en cargar en conexiones lentas.
